@@ -1,0 +1,3 @@
+hidden_size,best_epoch,validation_score
+32,11,0.3410060231130772
+64,11,0.3417278071499162
